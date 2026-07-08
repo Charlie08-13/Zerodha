@@ -1,0 +1,163 @@
+/* ===========================
+   Global Styles
+=========================== */
+
+body {
+  margin: 0;
+  padding-top: 67px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto",
+    "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans",
+    "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+/* ===========================
+   Navbar
+=========================== */
+
+.navbar {
+  height: 67px;
+  background: #fff;
+  border-bottom: 1px solid #eee !important;
+}
+
+.navbar .container {
+  max-width: 1100px;
+}
+
+.navbar-brand {
+  padding: 0;
+}
+
+.navbar-brand img {
+  width: 129px;
+}
+
+.navbar-nav .nav-link {
+  color: #666 !important;
+  font-size: 15px;
+  font-weight: 400;
+  padding: 0 18px !important;
+  transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #387ed1 !important;
+}
+
+.navbar-toggler {
+  border: none;
+  padding: 0;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* ===========================
+   Menu Icon Tooltip
+=========================== */
+
+.menu-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.menu-tooltip {
+  position: absolute;
+  top: 36px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #424242;
+  color: white;
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s ease;
+  z-index: 1000;
+}
+
+.menu-tooltip::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 5px solid #424242;
+}
+
+.menu-icon:hover .menu-tooltip {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ===========================
+   Support Page
+=========================== */
+
+#supportHero {
+  background-color: rgb(56, 126, 209);
+  color: white;
+}
+
+#supportHero a {
+  color: white;
+}
+
+#supportWrapper {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 150px;
+}
+
+#supportHero input {
+  width: 100%;
+  padding: 20px 50px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+}
+.footer-graveyard-links {
+  margin-top: 35px;
+  margin-bottom: 25px;
+}
+
+.footer-graveyard-links ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.footer-graveyard-links ul li {
+  display: inline-block;
+}
+
+.footer-graveyard-links a {
+  color: #666;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-graveyard-links a:hover {
+  color: #387ed1;
+}
